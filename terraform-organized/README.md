@@ -42,3 +42,4 @@ The resource has `prevent_destroy` enabled. Do not apply a plan that changes or 
 This project intentionally has no S3 backend configured, so it avoids the missing-backend-bucket error. If you later use an S3 backend, create a dedicated state bucket first, then configure the backend and run `terraform init -migrate-state` to migrate local state.
 
 # remote2
+# helo there
